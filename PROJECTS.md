@@ -1,6 +1,6 @@
 # Project catalogue
 
-Selected academic, personal, and lab projects. These summaries describe project work from my CV; source repositories and demos will be linked here as they are made public. Security-related work is for learning, defensive analysis, and explicitly authorized environments only.
+Selected software, security, machine-learning, and embedded-systems projects. Source repositories and demos can be linked here as they are made public. Security-related work is for learning, defensive analysis, and explicitly authorized environments only.
 
 ## Security research & labs
 
