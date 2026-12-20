@@ -1,6 +1,6 @@
 # Project catalogue
 
-Selected software, security, machine-learning, and embedded-systems projects. Source repositories and demos can be linked here as they are made public. Security-related work is for learning, defensive analysis, and explicitly authorized environments only.
+Runnable implementations are in [`projects/`](projects/README.md). This catalogue describes each project and the implementation's scope. Dual-use topics use defensive analysis or isolated simulations; no project captures keystrokes or traffic, embeds payloads, or disrupts wireless networks.
 
 ## Security research & labs
 

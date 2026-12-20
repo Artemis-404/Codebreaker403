@@ -32,4 +32,4 @@ A collection of software, cybersecurity, machine-learning, networking, and embed
 
 ---
 
-See [`PROJECTS.md`](PROJECTS.md) for project descriptions and technical focus areas. Repository and demo links can be added as individual projects are published.
+See [`PROJECTS.md`](PROJECTS.md) for the catalogue and [`projects/README.md`](projects/README.md) for installation, runnable commands, and tests. Implementations live in this repository under `projects/`.

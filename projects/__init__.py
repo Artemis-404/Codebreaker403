@@ -1,0 +1,1 @@
+"""Runnable, educational project suite."""
